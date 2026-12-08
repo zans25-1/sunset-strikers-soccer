@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Strikers — a five-a-side soccer game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a101c;
+    color: #f8f9fa;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+  }
+  h1 span { color: #ffd166; }
+  canvas {
+    display: block;
+    width: min(960px, 96vw);
+    height: auto;
+    border: 3px solid #ffd166;
+    border-radius: 12px;
+    background: #1e6b3a;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  }
+  p.controls {
+    margin: 0;
+    font-size: 14px;
+    color: #c9d4e3;
+    text-align: center;
+  }
+  p.controls b { color: #ffd166; }
+</style>
+</head>
+<body>
+  <h1>SUNSET <span>STRIKERS</span></h1>
+  <canvas id="game" width="960" height="600"></canvas>
+  <p class="controls">
+    <b>WASD / arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint (stamina) &nbsp;·&nbsp;
+    <b>Space</b> shoot &nbsp;·&nbsp; <b>click</b> shoot toward cursor &nbsp;·&nbsp;
+    <b>K</b> pass &nbsp;·&nbsp; <b>R</b> restart after full time &nbsp;·&nbsp; <b>M</b> mute
+  </p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
